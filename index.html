@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>Munna Adventure</title><link rel="stylesheet" href="style.css"></head>
+<body><main id="shell"><header><div class="brand">MUNNA <span>ADVENTURE</span></div><div class="topright">THE PLATFORM JOURNEY</div></header>
+<section id="gameWrap"><canvas id="game" width="960" height="540" aria-label="Munna Adventure game"></canvas>
+<div id="menu" class="overlay"><div class="panel"><div class="eyebrow">A PERSONAL PLATFORMER</div><h1>MUNNA<br><em>ADVENTURE</em></h1><p>Run, jump, collect coins and reach the flag.</p><button id="play">START ADVENTURE</button><small>Keyboard: A/D or ←/→ · Space to jump · Shift to run · J punch · K kick</small></div></div>
+<div id="pause" class="overlay hidden"><div class="panel"><h2>PAUSED</h2><button id="resume">RESUME</button><button id="restart" class="secondary">RESTART LEVEL</button></div></div>
+<div id="end" class="overlay hidden"><div class="panel"><h2 id="endTitle">LEVEL COMPLETE!</h2><p id="endText">Great job!</p><button id="again">PLAY AGAIN</button></div></div></section>
+<div class="mobile" aria-label="Touch controls"><button data-key="ArrowLeft">◀</button><button data-key="ArrowRight">▶</button><button data-key="Space" class="jump">JUMP</button><button data-key="KeyJ">PUNCH</button><button data-key="KeyK">KICK</button></div>
+<footer><span>Collect the coins <b>●</b> and reach the finish flag.</span><span>Built for Munna · HTML5 Canvas</span></footer></main><script src="game.js"></script></body></html>
